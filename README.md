@@ -1,6 +1,6 @@
 # Auto Center Pistão – site com roda 3D
 
-> **Projeto de demonstração – negócio fictício.** Feito para mostrar o tipo de site que eu crio para oficinas e negócios de bairro.
+> Projeto autoral, criado para mostrar o tipo de site que eu faço para oficinas e negócios de bairro. A oficina "Auto Center Pistão" é um nome inventado.
 
 ![Página inicial no computador](fotos/shot-d-story-00.png)
 
@@ -20,4 +20,4 @@ HTML, CSS e JavaScript puro, com [Three.js](https://threejs.org/) para o 3D. Nã
 Publique a pasta em qualquer hospedagem estática (GitHub Pages, Netlify) ou rode um servidor local, por exemplo `npx serve`. Abrindo o `index.html` direto com duplo clique, o navegador pode bloquear o 3D por segurança.
 
 ---
-Feito por **Wilmer Regalado** – Campinas, SP.
+Feito por **Wilmer Juniors Ly Regalado** – Campinas, SP.
